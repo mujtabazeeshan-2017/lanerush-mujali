@@ -1,0 +1,6 @@
+{
+  "name": "LaneRush & Status",
+  "description": "A realistic forward-facing 3-lane highway car dodging game paired with a structured weekly team status and release-notes document composer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
